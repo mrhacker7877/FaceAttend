@@ -1,0 +1,24 @@
+﻿# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Generated OpenCV model & runtime data
+data/trainer.yml
+data/attendance.csv
+known_faces/*.jpg
+known_faces/*.jpeg
+known_faces/*.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
